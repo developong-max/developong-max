@@ -3,7 +3,7 @@
 
 BSc Information Technology student at Wisconsin University, Accra, graduating in 2027. I work in DevOps, cloud infrastructure and IT support.
 
-I am currently a Junior DevOps Engineer and IT support team member at Mesika Limited, where I worked with a team of three to deliver a monitoring system and a CI/CD pipeline.
+From April 2025 to September 2026, I worked as a Junior DevOps Engineer and IT support team member at Mesika Limited, where I worked with a team of three to deliver a monitoring system and a CI/CD pipeline.
 
 ## What I am looking for
 
