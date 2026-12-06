@@ -1,5 +1,5 @@
 
-# ENOCH OPONG
+# Enoch Opong
 
 BSc Information Technology student at Wisconsin University, Accra, graduating in 2027. I work in DevOps, cloud infrastructure and IT support.
 
